@@ -1,7 +1,10 @@
-# Prospex
-O sistema será utilizado para enviar de 75 a 100 e-mails altamente personalizados por semana (15 a 20 por dia útil), operado diariamente por um profissional offshore, com uma etapa obrigatória de aprovação humana antes de cada envio.
+<div align="center">
 
----
+<img src="./frontend/assets/prospex.png" alt="Prospex Logo" width="280"/>
+
+Pesquisa Empresarial • Personalização • Aprovação Humana • Follow-ups Inteligentes
+
+</div>
 
 ### Os componentes principais incluem:
 
